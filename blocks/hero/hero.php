@@ -30,9 +30,9 @@ if (isset($block) && is_array($block)) {
 }
 ?>
 
-<div id="<?php echo esc_attr($id); ?>" class="<?php echo esc_attr($wrapper_classes); ?>" style="<?php echo esc_attr($styles); ?>">
-    <div class="grid grid-cols-1 lg:grid-cols-2 min-h-[450px] items-center">
-        <div class="flex align-center min-h-full md:order-1">
+<section id="<?php echo esc_attr($id); ?>" class="<?php echo esc_attr($wrapper_classes); ?>" style="<?php echo esc_attr($styles); ?>">
+    <div class="grid grid-cols-1 lg:grid-cols-2 items-center">
+        <div class="flex align-center min-h-full md:order-1 lg:h-[400px]">
             <?php if ($image) : ?>
                 <?php echo wp_get_attachment_image($image, 'large', false, array(
                     'class' => 'object-cover sm:aspect-2/1',
@@ -62,4 +62,4 @@ if (isset($block) && is_array($block)) {
             <?php endif; ?>
         </div>
     </div>
-</div>
+</section>
