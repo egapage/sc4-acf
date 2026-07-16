@@ -10,6 +10,9 @@ module.exports = {
   ],
   theme: {
     extend: {
+      fontSize: {
+        'h1': '1.625rem',
+      },
       colors: {
         primary: '#007cba',
         secondary: '#006ba1',

@@ -31,36 +31,34 @@ if (isset($block) && is_array($block)) {
 ?>
 
 <div id="<?php echo esc_attr($id); ?>" class="<?php echo esc_attr($wrapper_classes); ?>" style="<?php echo esc_attr($styles); ?>">
-    <div class="grid grid-cols-1 lg:grid-cols-2 min-h-[450px]">
-        <div class="flex flex-col justify-center px-8 py-16 lg:px-16">
+    <div class="grid grid-cols-1 lg:grid-cols-2 min-h-[450px] items-center">
+        <div class="flex align-center min-h-full md:order-1">
+            <?php if ($image) : ?>
+                <?php echo wp_get_attachment_image($image, 'large', false, array(
+                    'class' => 'object-cover sm:aspect-2/1',
+                    'alt' => esc_attr($heading ?: 'Hero image'),
+                )); ?>
+            <?php endif; ?>
+        </div>
+        <div class="flex flex-col h-fit justify-center px-4 py-8 lg:p-16 items-center text-center lg:items-start lg:text-left gap-8">
             <?php if ($heading) : ?>
-                <h1 class="text-4xl lg:text-5xl font-black text-primary mb-6">
+                <h1>
                     <?php echo esc_html($heading); ?>
                 </h1>
             <?php endif; ?>
 
             <?php if ($description) : ?>
-                <p class="text-lg text-gray-700 mb-8 leading-relaxed">
-                    <?php echo wp_kses_post($description); ?>
-                </p>
+                <div class="text-gray-700">
+                    <?php echo $description; ?>
+                </div>
             <?php endif; ?>
 
             <?php if ($button_text && $button_url) : ?>
-                <div>
-                    <a href="<?php echo esc_url($button_url); ?>"
-                       class="inline-block bg-primary text-white font-bold px-8 py-4 rounded-lg hover:bg-primary-dark transition-colors duration-200">
+                <div class="inline-block bg-primary text-white font-bold px-16 py-3 hover:bg-primary-dark transition-colors duration-200">
+                    <a href="<?php echo esc_url($button_url); ?>">
                         <?php echo esc_html($button_text); ?>
                     </a>
                 </div>
-            <?php endif; ?>
-        </div>
-
-        <div class="relative min-h-[300px] lg:min-h-full">
-            <?php if ($image) : ?>
-                <?php echo wp_get_attachment_image($image, 'large', false, array(
-                    'class' => 'absolute inset-0 w-full h-full object-cover',
-                    'alt' => esc_attr($heading ?: 'Hero image'),
-                )); ?>
             <?php endif; ?>
         </div>
     </div>
