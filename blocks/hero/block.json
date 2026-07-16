@@ -1,0 +1,16 @@
+{
+    "name": "acf/hero",
+    "title": "Hero",
+    "description": "A hero section with heading, description, CTA button, and image",
+    "category": "sc4-blocks",
+    "icon": "cover-image",
+    "keywords": ["hero", "banner", "header"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "hero.php"
+    },
+    "supports": {
+        "anchor": true,
+        "align": false
+    }
+}

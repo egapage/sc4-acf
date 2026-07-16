@@ -1,0 +1,13 @@
+{
+  "name": "sc4",
+  "version": "1.0.0",
+  "description": "SC4 WordPress Theme",
+  "scripts": {
+    "build:tailwind": "tailwindcss -i ./assets/css/input.css -o ./style.css --minify",
+    "dev:tailwind": "tailwindcss -i ./assets/css/input.css -o ./style.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/cli": "^4.0.0"
+  }
+}

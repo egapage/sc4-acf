@@ -1,0 +1,16 @@
+{
+    "name": "acf/testimonial",
+    "title": "Testimonial",
+    "description": "A custom testimonial block with color settings",
+    "category": "formatting",
+    "icon": "format-quote",
+    "keywords": ["testimonial", "quote", "review"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "testimonial.php"
+    },
+    "supports": {
+        "anchor": true,
+        "align": false
+    }
+}

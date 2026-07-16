@@ -1,0 +1,21 @@
+/* Apply Lato to the entire editor */
+.editor-styles-wrapper {
+    font-family: 'Lato', ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4,
+.editor-styles-wrapper h5,
+.editor-styles-wrapper h6 {
+    font-family: 'Lato', ui-sans-serif, system-ui, sans-serif;
+}
+
+.editor-styles-wrapper p,
+.editor-styles-wrapper a,
+.editor-styles-wrapper li,
+.editor-styles-wrapper span,
+.editor-styles-wrapper div {
+    font-family: 'Lato', ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
